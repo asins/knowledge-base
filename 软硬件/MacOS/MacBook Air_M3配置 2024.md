@@ -11,7 +11,6 @@ ding @223.5.5.5 +tcp google.com
 - 223.5.5.5 阿里的
 - 8.8.8.8  google 的
 - 180.76.76.76 百度的
-  
 ### 翻墙
 我是花百来块使用着一个飞机场，本机使用`ClashX` 珍藏版，通过订阅来更新机器信息，不细说了，各显神通吧～。
 
@@ -55,6 +54,22 @@ cd ~/Development/dotfiles/
 
 ### 终端软件
 
+## 命令行替代
+
+Rust 规避了 C++ 项目的弊病，同时保证了良好的跨平台性质，被广泛用于命令行工具的重写。
+
+- ✅ 使用 `bat` 替换 `cat`
+- 使用 `bottom` 替换 `top` 和 `htop`
+- 使用 `du` 替换 `dust`
+- 使用 `fd` 替换 `find`
+- ✅ 使用 `gitui` 替换 `lazygit`
+- 使用 `lsd` 替换 `ls`
+- 使用 `lsd --tree` 替换 `tree`
+- ✅ 使用 `ripgrep` 替换 `grep`
+- 使用 `sd` 替换 `sed`
+- 使用 `tealdeer` 替换 `tldr` 和 `man`
+- ✅ 使用 `zoxide` 替换 `cd` 和 `z.lua`
+
 #### brew
 
 这软件没啥说的，用MacOS的都知道是什么。需要说明的是我追加了一个tap：`  brew tap buo/cask-upgrade`让brew可以通过命令更新已安装软件版本。
@@ -85,6 +100,46 @@ end
 | nginx    | Http服务器                     |      |
 | ripgrep  |                                |      |
 
+#### atuin
+
+管理终端中的历史搜索记录，支持远程同步配置，以下为官方同步服务账号
+
+```sh
+atuin register -u asins -e asinsimple@gmail.com -p lwk_123654
+
+atuin key # 历史数据的加密密钥
+advice throw erupt accuse permit health omit now board exact alert rug visual seek start helmet head waste weasel discover raise metal alter coast
+
+# 登录到一个新的机器上，需要使用加密密钥
+atuin login -u <USERNAME> -p <PASSWORD> -k <KEY>
+```
+
+#### starship
+
+Starship 是个命令行主题，简单高效、容易配置（基本不用配置）。
+
+```sh
+# 安装
+brew install starship
+
+# 集成到fish中
+starship init fish | source
+```
+
+#### zoxide
+
+zoxide是个更智能的 cd 命令(用 z 来快速跳转)工具。
+
+```sh
+# 安装
+brew install zoxide
+
+# 集成到fish中
+zoxide init fish | source
+```
+
+
+
 ### 系统软件
 
 #### 清歌输入法
@@ -104,6 +159,6 @@ brew install --cask squirrel
 rm -rf ~/Library/Rime
 
 # 克隆五笔配置放到 ~/Library/Rime
-git clone https://github.com/asins/rime-wubi86-jidian ~/Code/rime-wubi86-jidian
-ln -sfv ~/Code/rime-wubi86-jidian /Users/asins/Library/Rime
+git clone https://github.com/asins/rime-wubi86-jidian ~/Development/rime-wubi86-jidian
+ln -sfv ~/Development/rime-wubi86-jidian /Users/asins/Library/Rime
 ```
