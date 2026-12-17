@@ -1,10 +1,3 @@
-+++
-title = "结合count与分页查询的sql"
-template = "page.html"
-date = "2022-03-04"
-updated = "2022-03-04"
-+++
-
 有个需求要从数据库中查询出用户名称及地址，并显示总行数，一般情况下分页数据及总行数需要写成两条sql。
 
 查询分页数据：
@@ -34,3 +27,8 @@ LEFT JOIN (SELECT COUNT(*) AS Totals, 0 AS Bonus
 WHERE Status='URGENT';
 ```
 
+&nbsp;
+
+```sql
+SELECT Tabl
+```
